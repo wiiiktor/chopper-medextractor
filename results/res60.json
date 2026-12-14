@@ -1,0 +1,99 @@
+{
+ "n_notes": 60,
+ "mean_note_tokens": 8543.283333333333,
+ "trunc": {
+  "overall": 0.30277777777777776,
+  "per_field": {
+   "age": 1.0,
+   "admission_date": 1.0,
+   "allergy": 0.3333333333333333,
+   "smoking_status": 0.3,
+   "ejection_fraction": 0.0,
+   "procedure": 0.0,
+   "stopped_drugs": 0.0,
+   "discharge_diagnosis": 0.0,
+   "discharge_drugs": 0.0,
+   "dose": 0.0,
+   "follow_up_date": 0.0,
+   "cancer": 1.0
+  },
+  "sec_per_note": 0.12778422037760417,
+  "tokens_read": 2048.0
+ },
+ "split": {
+  "overall": 0.9214984398317732,
+  "per_field": {
+   "age": 1.0,
+   "admission_date": 1.0,
+   "allergy": 1.0,
+   "smoking_status": 1.0,
+   "ejection_fraction": 0.9833333333333333,
+   "procedure": 0.7833333333333333,
+   "stopped_drugs": 0.6003174603174602,
+   "discharge_diagnosis": 1.0,
+   "discharge_drugs": 0.7909971509971503,
+   "dose": 0.9333333333333333,
+   "follow_up_date": 1.0,
+   "cancer": 0.9666666666666667
+  },
+  "sec_per_note": 0.3906443516413371,
+  "tokens_read": 8536.283333333333
+ },
+ "chop_union": {
+  "overall": 0.6277276735610068,
+  "per_field": {
+   "age": 1.0,
+   "admission_date": 0.9833333333333333,
+   "allergy": 0.5,
+   "smoking_status": 0.9833333333333333,
+   "ejection_fraction": 0.8,
+   "procedure": 0.65,
+   "stopped_drugs": 0.490873015873016,
+   "discharge_diagnosis": 0.7166666666666667,
+   "discharge_drugs": 0.2585257335257335,
+   "dose": 0.15,
+   "follow_up_date": 0.0,
+   "cancer": 1.0
+  },
+  "sec_per_note": 14.316759773095448,
+  "tokens_read": 2666.766666666667
+ },
+ "chop_field": {
+  "overall": 0.9077337098554847,
+  "per_field": {
+   "age": 1.0,
+   "admission_date": 1.0,
+   "allergy": 1.0,
+   "smoking_status": 0.9833333333333333,
+   "ejection_fraction": 0.9833333333333333,
+   "procedure": 0.9666666666666667,
+   "stopped_drugs": 0.7094444444444442,
+   "discharge_diagnosis": 0.9833333333333333,
+   "discharge_drugs": 0.4500267404880407,
+   "dose": 0.95,
+   "follow_up_date": 1.0,
+   "cancer": 0.8666666666666667
+  },
+  "sec_per_note": 14.802668988704681,
+  "tokens_read": 6316.95
+ },
+ "oracle": {
+  "overall": 0.9351090256301811,
+  "per_field": {
+   "age": 1.0,
+   "admission_date": 1.0,
+   "allergy": 1.0,
+   "smoking_status": 1.0,
+   "ejection_fraction": 1.0,
+   "procedure": 0.9833333333333333,
+   "stopped_drugs": 0.9166666666666664,
+   "discharge_diagnosis": 0.9833333333333333,
+   "discharge_drugs": 0.5879749742288443,
+   "dose": 1.0,
+   "follow_up_date": 1.0,
+   "cancer": 0.75
+  },
+  "sec_per_note": null,
+  "tokens_read": null
+ }
+}

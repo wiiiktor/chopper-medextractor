@@ -1,0 +1,215 @@
+{
+ "n_notes": 60,
+ "long": false,
+ "trunc": {
+  "overall": 0.30277777777777776,
+  "per_field": {
+   "age": 1.0,
+   "admission_date": 1.0,
+   "allergy": 0.3333333333333333,
+   "smoking_status": 0.3,
+   "ejection_fraction": 0.0,
+   "procedure": 0.0,
+   "stopped_drugs": 0.0,
+   "discharge_diagnosis": 0.0,
+   "discharge_drugs": 0.0,
+   "dose": 0.0,
+   "follow_up_date": 0.0,
+   "cancer": 1.0
+  },
+  "sec_per_note": 0.06608873208363851,
+  "tokens_read": 2048.0
+ },
+ "split": {
+  "overall": 0.9214984398317733,
+  "per_field": {
+   "age": 1.0,
+   "admission_date": 1.0,
+   "allergy": 1.0,
+   "smoking_status": 1.0,
+   "ejection_fraction": 0.9833333333333333,
+   "procedure": 0.7833333333333333,
+   "stopped_drugs": 0.6003174603174602,
+   "discharge_diagnosis": 1.0,
+   "discharge_drugs": 0.790997150997151,
+   "dose": 0.9333333333333333,
+   "follow_up_date": 1.0,
+   "cancer": 0.9666666666666667
+  },
+  "sec_per_note": 0.2085159460703532,
+  "tokens_read": 8536.283333333333
+ },
+ "bm25_field": {
+  "overall": 0.8829805996472664,
+  "per_field": {
+   "age": 0.95,
+   "admission_date": 0.6666666666666666,
+   "allergy": 0.55,
+   "smoking_status": 0.9666666666666667,
+   "ejection_fraction": 1.0,
+   "procedure": 0.9833333333333333,
+   "stopped_drugs": 0.8833333333333333,
+   "discharge_diagnosis": 1.0,
+   "discharge_drugs": 0.7291005291005291,
+   "dose": 0.9,
+   "follow_up_date": 1.0,
+   "cancer": 0.9666666666666667
+  },
+  "sec_per_note": 0.26714285612106325,
+  "tokens_read": 1643.0166666666667
+ },
+ "dense_field": {
+  "overall": 0.9083509700176368,
+  "per_field": {
+   "age": 0.9833333333333333,
+   "admission_date": 0.7666666666666667,
+   "allergy": 0.9833333333333333,
+   "smoking_status": 0.9833333333333333,
+   "ejection_fraction": 1.0,
+   "procedure": 0.48333333333333334,
+   "stopped_drugs": 0.8722222222222221,
+   "discharge_diagnosis": 1.0,
+   "discharge_drugs": 0.9613227513227512,
+   "dose": 0.8666666666666667,
+   "follow_up_date": 1.0,
+   "cancer": 1.0
+  },
+  "sec_per_note": 0.36491372585296633,
+  "tokens_read": 1644.9666666666667
+ },
+ "chop_field_cs0": {
+  "overall": 0.9172722071148284,
+  "per_field": {
+   "age": 1.0,
+   "admission_date": 1.0,
+   "allergy": 1.0,
+   "smoking_status": 0.9833333333333333,
+   "ejection_fraction": 1.0,
+   "procedure": 0.9666666666666667,
+   "stopped_drugs": 0.7761111111111111,
+   "discharge_diagnosis": 0.9833333333333333,
+   "discharge_drugs": 0.5144887076001627,
+   "dose": 0.9166666666666666,
+   "follow_up_date": 1.0,
+   "cancer": 0.8666666666666667
+  },
+  "sec_per_note": 2.8920817534128824,
+  "tokens_read": 4101.483333333334
+ },
+ "chop_field_cs1": {
+  "overall": 0.907733709855485,
+  "per_field": {
+   "age": 1.0,
+   "admission_date": 1.0,
+   "allergy": 1.0,
+   "smoking_status": 0.9833333333333333,
+   "ejection_fraction": 0.9833333333333333,
+   "procedure": 0.9666666666666667,
+   "stopped_drugs": 0.7094444444444444,
+   "discharge_diagnosis": 0.9833333333333333,
+   "discharge_drugs": 0.4500267404880408,
+   "dose": 0.95,
+   "follow_up_date": 1.0,
+   "cancer": 0.8666666666666667
+  },
+  "sec_per_note": 2.9060574730237323,
+  "tokens_read": 6316.95
+ },
+ "chop_field_cs2": {
+  "overall": 0.898066601093687,
+  "per_field": {
+   "age": 1.0,
+   "admission_date": 1.0,
+   "allergy": 1.0,
+   "smoking_status": 0.9833333333333333,
+   "ejection_fraction": 0.9833333333333333,
+   "procedure": 0.9833333333333333,
+   "stopped_drugs": 0.6337301587301586,
+   "discharge_diagnosis": 0.9833333333333333,
+   "discharge_drugs": 0.4097357210607536,
+   "dose": 0.95,
+   "follow_up_date": 1.0,
+   "cancer": 0.85
+  },
+  "sec_per_note": 2.918281579017639,
+  "tokens_read": 7930.85
+ },
+ "chop_small_cs1": {
+  "overall": 0.9523410540077207,
+  "per_field": {
+   "age": 1.0,
+   "admission_date": 1.0,
+   "allergy": 1.0,
+   "smoking_status": 1.0,
+   "ejection_fraction": 1.0,
+   "procedure": 0.9833333333333333,
+   "stopped_drugs": 0.9361111111111112,
+   "discharge_diagnosis": 0.9833333333333333,
+   "discharge_drugs": 0.6586482036482035,
+   "dose": 0.9166666666666666,
+   "follow_up_date": 1.0,
+   "cancer": 0.95
+  },
+  "sec_per_note": 2.0481096267700196,
+  "tokens_read": 4180.666666666667
+ },
+ "chop_budget": {
+  "overall": 0.6902783481950149,
+  "per_field": {
+   "age": 1.0,
+   "admission_date": 0.9833333333333333,
+   "allergy": 0.65,
+   "smoking_status": 0.9333333333333333,
+   "ejection_fraction": 0.43333333333333335,
+   "procedure": 0.5,
+   "stopped_drugs": 0.4027777777777778,
+   "discharge_diagnosis": 0.4,
+   "discharge_drugs": 0.6472290672290669,
+   "dose": 0.6,
+   "follow_up_date": 0.7333333333333333,
+   "cancer": 1.0
+  },
+  "sec_per_note": 2.6814008990923566,
+  "tokens_read": 1516.1166666666666
+ },
+ "oracle": {
+  "overall": 0.9351090256301814,
+  "per_field": {
+   "age": 1.0,
+   "admission_date": 1.0,
+   "allergy": 1.0,
+   "smoking_status": 1.0,
+   "ejection_fraction": 1.0,
+   "procedure": 0.9833333333333333,
+   "stopped_drugs": 0.9166666666666666,
+   "discharge_diagnosis": 0.9833333333333333,
+   "discharge_drugs": 0.587974974228844,
+   "dose": 1.0,
+   "follow_up_date": 1.0,
+   "cancer": 0.75
+  },
+  "sec_per_note": null,
+  "tokens_read": null
+ },
+ "chop_cs1_minus_split": {
+  "mean": -0.013764729976288314,
+  "ci95": [
+   -0.02717401169092349,
+   -7.1538046577198944e-06
+  ]
+ },
+ "chop_cs1_minus_bm25_field": {
+  "mean": 0.024753110208218562,
+  "ci95": [
+   0.004631904458916866,
+   0.047824258351154586
+  ]
+ },
+ "chop_cs1_minus_dense_field": {
+  "mean": -0.0006172601621518059,
+  "ci95": [
+   -0.01882766607675664,
+   0.01902805576322729
+  ]
+ }
+}
